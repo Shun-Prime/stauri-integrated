@@ -1,6 +1,6 @@
 # Stauri Integrated Services Limited
 
-[Launch the demo](https://shun-planet.github.io/stauri-integrated/)
+[Launch the demo](https://shun-prime.github.io/stauri-integrated/)
 
 A React and TypeScript website for a marine and engineering contractor in Rivers State, Nigeria. Visitors can explore five service areas, review fabrication work and prepare an enquiry for the service they selected.
 
